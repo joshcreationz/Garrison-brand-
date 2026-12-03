@@ -4,3 +4,7 @@
 |---|---|---|---|---|
 | 2026-11-25 | Yard Series: "EVERY BARREL GOT A STORY" comeback carousel (barrel season, Thanksgiving travel week) | Carousel 4:5 + 3 stories | Coke's American Dream Tee | idea, not posted. SCRAPPED: off-plan, Week 1 leads with Coat of Arm |
 | 2026-11-25 | Set the stage: bio, crest profile pic, highlight covers. Story: crest on black, "soon come." | No feed post + 1 story | Coat of Arm crest | planned (plan.md WED) |
+| 2026-11-30 | Josh posted: Coat of Arm carousel. "JOIN THE ENDZ VIA GRSNWORLD.COM / WERUNTINGS. / [ GRSNWORLD.COM ]" | Carousel | Coat of Arm hoodie | posted. 185 reach, 21 likes, 2 comments (Windsor cache) |
+| 2026-11-30 | Josh posted: "COAT OF ARM 🇯🇲 12.15 / 12PM EST WERUNTINGS" | Carousel | Coat of Arm hoodie | posted. 62 reach, 10 likes, 1 comment |
+| 2026-11-30 | Josh posted: "OUT OF MANY.12.04" | Carousel | Coat of Arm hoodie | posted. 342 reach, 19 likes. Best reach so far |
+| 2026-12-03 | Drafted: single night portrait, "12.04" + GARRISON© small on the photo, no caption. Story: "TOMORROW." over the same shot | Single 4:5 + 1 story | Coat of Arm hoodie | drafted, waiting on Josh |
