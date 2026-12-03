@@ -7,4 +7,5 @@
 | 2026-11-30 | Josh posted: Coat of Arm carousel. "JOIN THE ENDZ VIA GRSNWORLD.COM / WERUNTINGS. / [ GRSNWORLD.COM ]" | Carousel | Coat of Arm hoodie | posted. 185 reach, 21 likes, 2 comments (Windsor cache) |
 | 2026-11-30 | Josh posted: "COAT OF ARM 🇯🇲 12.15 / 12PM EST WERUNTINGS" | Carousel | Coat of Arm hoodie | posted. 62 reach, 10 likes, 1 comment |
 | 2026-11-30 | Josh posted: "OUT OF MANY.12.04" | Carousel | Coat of Arm hoodie | posted. 342 reach, 19 likes. Best reach so far |
-| 2026-12-03 | Drafted: single night portrait, "12.04" + GARRISON© small on the photo, no caption. Story: "TOMORROW." over the same shot | Single 4:5 + 1 story | Coat of Arm hoodie | drafted, waiting on Josh |
+| 2026-12-03 | Drafted: single night portrait with "12.04" | Single 4:5 + story | Coat of Arm hoodie | SCRAPPED: Josh already posted that shot, and 12.04 was wrong |
+| 2026-12-03 | Drafted: "12.12 THE STORE OPENS." product carousel. Cover on black, then studio plates: We Run Tings hoodie, red crest beanie, black crest beanie, GRSN beanie, the lineup. No shoot photos | Carousel 4:5, 6 slides | Drop pieces | drafted, waiting on Josh |

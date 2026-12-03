@@ -29,3 +29,7 @@ Target after week 1: 3 feed posts a week plus stories every day.
 
 ## Highlights, named like drops
 [ THE ENDZ ] [ ARCHIVE 01 ] [ COAT OF ARM ] [ 11.26 ] [ 12.26 ] [ ALWAYS ]
+
+## Drop date (from Josh, Dec 3)
+**Store opens 12.12.** Every countdown, sticker and caption points at 12.12. The "12.15" and "12.04" in earlier captions are out of date.
+Rule: never reuse a photo that's already on the feed. Check the posted carousels first.
