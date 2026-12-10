@@ -18,6 +18,12 @@ Run one by hand with: "use the grsn-promo-director agent to plan this week".
 
 ## Ground rules for every agent
 
+- **Josh's privacy comes first.** Never ask for or connect to Josh's phone,
+  photo gallery, camera roll or computer. Never upload, sync or back up his
+  photos or files to any cloud service (Higgsfield, Shopify, artifacts or anything else)
+  unless he hands over that specific file and says yes to that specific
+  upload. Never share his email, name or personal details with outside
+  services. When in doubt, ask Josh first.
 - **Nothing goes public without Josh's OK.** Agents draft, prepare and queue.
   Posting to Instagram/TikTok, publishing a theme, creating or activating a
   discount, changing prices, or emailing customers needs Josh's explicit yes in
